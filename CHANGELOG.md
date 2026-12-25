@@ -1,3 +1,7 @@
+## 25 December 2026 — documentary evidence and provenance review
+
+Add a documentation-only review confirming the public 65/65 simulator 1.1-H02 evidence remains tied to its recorded source commit; keep workbook local checks and owner-reported Excel behavior separate. Record the 12 November Library dashboard as a distinct, non-published artifact with historical test-sheet caveats. Do not create BUD-008 without a confirmed human decision. No workbook, simulator, or manual changes; no new tests executed.
+
 ## 29 October 2026 — advanced evidence review and portfolio refresh
 
 Publish private BUD corrective 1.1-H02 with read-only master lookup preserving invoice-source discrepancies; 65/65 Node cases. Record user-reported scoped Excel comparison and functional acceptance. Update README/guide/review and public portfolio example. Preserve workbook binary and real-data/full-native limitations.
