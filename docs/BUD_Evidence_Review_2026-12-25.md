@@ -40,6 +40,6 @@ No workbook, simulator source, or manual was changed. No production-readiness cl
 1. Review the complete 12 November dashboard workbook and determine which rules, if any, reflect a newly approved human decision.
 2. Assign a decision ID only after the owner confirms the decision, date, scope, and acceptance criteria; do not backfill BUD-008 from artifact existence alone.
 3. Update the user manual only against confirmed rules and a clearly identified workbook/simulator version.
-4. Obtain human review of this document and a repository-wide confidentiality review before merging to `main` or updating the portfolio.
+4. Obtain human review of the published wording and a repository-wide confidentiality review before any subsequent portfolio update or functional release.
 
 **Disposition:** documentation-only review; no new BUD decision or release is asserted.
